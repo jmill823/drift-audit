@@ -49,9 +49,7 @@ Append-only: a correction is a new entry, never an edit to a prior one. See `exa
 
 The audit ends with one line: `PASS` (no confirmed defects) or `CATCH(n)` followed by the entries. The skill proposes fixes but never applies them, and never merges. The human decides.
 
-## Part of Structural Mistrust
-
-drift-audit is the operational core of the [Structural Mistrust](https://jmill823.github.io/deltascanner-ai-pm/structural-mistrust-brief.html) eval framework — treat agent-delivered work as claims to be checked, not facts to be trusted.
+## It audits itself
 
 This repo runs its own skill — see [ops/catch-ledger.json](ops/catch-ledger.json) for the catches from its own build.
 
