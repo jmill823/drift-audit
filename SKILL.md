@@ -5,7 +5,7 @@ description: Use after a coding agent delivers work — a build, a PR, a doc cha
 
 # Drift audit
 
-Audits agent-delivered work against its own claims, classifies every confirmed defect into a drift class, and appends it to an append-only catch ledger with receipts. The operational core of the [Structural Mistrust](https://jmill823.github.io/deltascanner-ai-pm/structural-mistrust-brief.html) eval framework.
+Audits agent-delivered work against its own claims, classifies every confirmed defect into a drift class, and appends it to an append-only catch ledger with receipts.
 
 ## Establish the claim surface
 
@@ -17,7 +17,7 @@ For each claim, find the receipt that proves or breaks it: file path + line, com
 
 - A claim without a receipt is UNVERIFIED — never assumed true. Confident-fill is the failure this skill exists to catch.
 - When docs and code disagree, the doc is wrong until proven otherwise — never the reverse.
-- Sweep for concept-level drift, not just exact-match: changing "10 agents" to "8 agents" in one file doesn't fix "ran a 10-agent fleet" in another — the sentence drifted, not just the token. Search for the concept, not the string.
+- Sweep for concept-level drift, not just exact-match: changing "3 retries" to "5 retries" in one file doesn't fix "gives up after the third attempt" in another — the sentence drifted, not just the token. Search for the concept, not the string.
 
 ## Classify
 
